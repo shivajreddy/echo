@@ -1,6 +1,40 @@
 [package]
 name = "echo"
 version = "0.1.0"
-edition = "2024"
+edition = "2021"
+authors = ["Echo Team"]
+description = "Fast text-to-speech CLI using Piper TTS"
+license = "MIT"
+
+[[bin]]
+name = "echo"
+path = "src/main.rs"
 
 [dependencies]
+# CLI
+clap = { version = "4.5", features = ["derive"] }
+
+# TTS Engine - using simplified approach
+# Note: Full Piper integration requires espeak-ng and onnxruntime
+# For reference implementation, we'll use a simpler TTS approach
+tts = "0.26"  # Cross-platform TTS library
+
+# Audio
+hound = "3.5"  # WAV file I/O
+
+# Error handling
+anyhow = "1.0"
+thiserror = "1.0"
+
+# Serialization
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# HTTP client for downloading models
+reqwest = { version = "0.12", features = ["blocking", "json"] }
+
+# Utilities
+dirs = "5.0"  # Cross-platform directories
+
+[dev-dependencies]
+tempfile = "3.10"
