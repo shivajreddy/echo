@@ -1,0 +1,29 @@
+
+# Rust build artifacts
+/target
+Cargo.lock
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Downloaded voice models (can be large)
+/voices/
+*.onnx
+*.onnx.json
+
+# Test outputs
+/test_output/
+*.wav
+*.mp3
+
+# Environment and secrets
+.env
+.env.local
+
+# OS
+Thumbs.db
