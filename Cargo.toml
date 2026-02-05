@@ -1,6 +1,18 @@
 [package]
 name = "echo"
 version = "0.1.0"
-edition = "2024"
+edition = "2021"
 
 [dependencies]
+anyhow = "1.0.100"
+dirs = "6.0.0"
+hound = "3.5.1"
+onnxruntime = "0.0.14"
+reqwest = "0.13.1"
+serde = "1.0.228"
+serde_json = "1.0.149"
+
+[dependencies.clap]
+version = "4.5.57"
+features = ["derive"]
+
